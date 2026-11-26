@@ -1,2 +1,2 @@
 # Bia-Fugolin
-Bióloga e mestranda 
+Bióloga e mestranda na área de genética molecular humana
